@@ -1,0 +1,24 @@
+================================================================================
+WINDOWS LOG ANALYSIS REPORT
+================================================================================
+Generated: 2025-12-27 22:26:34
+================================================================================
+
+SECURITY FINDINGS:
+--------------------------------------------------------------------------------
+📋 Total Events Analyzed: 3
+────────────────────────────────────────────────────────────────────────────────
+🔴 CRITICAL - Event ID 1102: Audit Log Cleared (CRITICAL - Evidence Tampering) - 1 occurrence(s)
+⚠️ INFO - Event ID 4624: Successful Logon - 1 occurrence(s)
+
+📊 Top Event Sources:
+   • Microsoft-Windows-Security-Auditing: 2 events
+   • Microsoft-Windows-Eventlog: 1 events
+
+💻 Affected Systems: alice.insecurebank.local
+
+👤 Detected Users: bob, -, ANONYMOUS LOGON
+
+================================================================================
+END OF REPORT
+================================================================================

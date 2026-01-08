@@ -1,0 +1,82 @@
+================================================================================
+PCAP ANALYSIS REPORT
+================================================================================
+Generated: 2025-12-27 22:27:45
+Analyzer: Unified Log & PCAP Analyzer v2.0
+================================================================================
+
+📊 BASIC STATISTICS
+--------------------------------------------------------------------------------
+File Name      : VulnBook.pcap
+File Size      : 689.94 KB
+Packet Count   : 0
+Start Time     : 
+End Time       : 
+
+🌐 PROTOCOL HIERARCHY
+--------------------------------------------------------------------------------
+  • eth: frames:1289 frames
+  • ip: frames:1289 frames
+  • tcp: frames:1287 frames
+  • ssh: frames:57 frames
+  • http: frames:176 frames
+  • data-text-lines: frames:41 frames
+  • tcp.segments: frames:41 frames
+  • urlencoded-form: frames:5 frames
+  • data: frames:1 frames
+  • tcp.segments: frames:1 frames
+  • udp: frames:2 frames
+  • ntp: frames:2 frames
+
+🖥️  IP ENDPOINTS
+--------------------------------------------------------------------------------
+Total IPv4 addresses: 4
+Top 10 IPv4 addresses:
+  • 139.162.5.233
+  • 103.126.36.4
+  • 161.35.149.222
+  • 5.223.47.121
+
+🌍 HTTP TRAFFIC ANALYSIS
+--------------------------------------------------------------------------------
+Total HTTP Requests: 88
+
+HTTP Methods:
+  • GET: 82
+  • POST: 6
+
+Sample HTTP Requests (first 10):
+  • GET 139.162.5.233:5000/login
+  • GET 139.162.5.233:5000/static/style.css
+  • GET 139.162.5.233:5000/static/background.png
+  • POST 139.162.5.233:5000/login
+  • GET 139.162.5.233:5000/
+  • GET 139.162.5.233:5000/static/style.css
+  • GET 139.162.5.233:5000/static/uploads/htb.webp
+  • GET 139.162.5.233:5000/friend_requests
+  • GET 139.162.5.233:5000/static/style.css
+  • GET 139.162.5.233:5000/friends
+
+🔍 DNS QUERIES
+--------------------------------------------------------------------------------
+  No DNS queries found
+
+🔒 SECURITY FINDINGS
+--------------------------------------------------------------------------------
+  ✅ No obvious security issues detected
+
+🔐 TLS/SSL ANALYSIS
+--------------------------------------------------------------------------------
+Total TLS Connections: 0
+
+💬 TOP CONVERSATIONS
+--------------------------------------------------------------------------------
+Source IP → Destination IP | Packets | Bytes
+--------------------------------------------------------------------------------
+  139.162.5.233 → 103.126.36.4 | 530 pkts | 91 bytes
+  161.35.149.222 → 139.162.5.233 | 52 pkts | 13 bytes
+  139.162.5.233 → 5.223.47.121 | 1 pkts | 90 bytes
+
+================================================================================
+END OF REPORT
+================================================================================

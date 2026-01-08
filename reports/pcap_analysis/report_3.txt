@@ -1,0 +1,91 @@
+================================================================================
+PCAP ANALYSIS REPORT
+================================================================================
+Generated: 2025-12-27 22:32:22
+Analyzer: Unified Log & PCAP Analyzer v2.0
+================================================================================
+
+📊 BASIC STATISTICS
+--------------------------------------------------------------------------------
+File Name      : annoying.pcapng
+File Size      : 30599.40 KB
+Packet Count   : 0
+Start Time     : 
+End Time       : 
+
+🌐 PROTOCOL HIERARCHY
+--------------------------------------------------------------------------------
+  • eth: frames:3272 frames
+  • ip: frames:3272 frames
+  • tcp: frames:3258 frames
+  • data: frames:351 frames
+  • lbmsrs: frames:2 frames
+  • tcp.segments: frames:2 frames
+  • data: frames:1 frames
+  • http: frames:8 frames
+  • data-text-lines: frames:4 frames
+  • tcp.segments: frames:4 frames
+  • urlencoded-form: frames:3 frames
+  • icmp: frames:14 frames
+
+🖥️  IP ENDPOINTS
+--------------------------------------------------------------------------------
+Total IPv4 addresses: 9
+Top 10 IPv4 addresses:
+  • 127.0.0.1
+  • 127.0.0.4
+  • 127.0.0.9
+  • 127.0.0.5
+  • 127.0.0.7
+  • 127.0.0.10
+  • 127.0.0.2
+  • 127.0.0.6
+  • 127.0.0.3
+
+🌍 HTTP TRAFFIC ANALYSIS
+--------------------------------------------------------------------------------
+Total HTTP Requests: 4
+
+HTTP Methods:
+  • GET: 1
+  • POST: 3
+
+Sample HTTP Requests (first 10):
+  • GET 127.0.0.1:8000/
+  • POST 127.0.0.1:8000/
+  • POST 127.0.0.1:8000/
+  • POST 127.0.0.1:8000/
+
+🔍 DNS QUERIES
+--------------------------------------------------------------------------------
+  No DNS queries found
+
+🔒 SECURITY FINDINGS
+--------------------------------------------------------------------------------
+  🔴 NetBus trojan port (12345) detected
+
+🔐 TLS/SSL ANALYSIS
+--------------------------------------------------------------------------------
+Total TLS Connections: 0
+
+💬 TOP CONVERSATIONS
+--------------------------------------------------------------------------------
+Source IP → Destination IP | Packets | Bytes
+--------------------------------------------------------------------------------
+  127.0.0.1 → 127.0.0.4 | 838 pkts | 55 bytes
+  127.0.0.1 → 127.0.0.9 | 454 pkts | 30 bytes
+  127.0.0.1 → 127.0.0.5 | 12 pkts | 922 bytes
+  127.0.0.1 → 127.0.0.7 | 12 pkts | 946 bytes
+  127.0.0.1 → 127.0.0.10 | 6 pkts | 428 bytes
+  127.0.0.1 → 127.0.0.2 | 2 pkts | 108 bytes
+  127.0.0.1 → 127.0.0.6 | 2 pkts | 108 bytes
+  127.0.0.1 → 127.0.0.3 | 1 pkts | 54 bytes
+  127.0.0.1 → 127.0.0.1 | 0 pkts | 0 bytes
+
+⚡ SUSPICIOUS PATTERNS DETECTED
+--------------------------------------------------------------------------------
+  🔍 SYN packets detected (potential port scanning) (1+ occurrences)
+
+================================================================================
+END OF REPORT
+================================================================================
